@@ -1,6 +1,9 @@
 # 색 코드들
 
+
 이 문서는 설정에 color= 부분에 들어가는 색 코드를 설명한 항목입니다.
+
+[설정 문서로 돌아가기](http://github.com/itstake/MinecraftModAutoInstaller/wiki/Setting)
 
 ![](http://i.imgur.com/K88zU55.png)-0
 

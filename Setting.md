@@ -104,6 +104,6 @@ zip 파일을 압축풀 경로를 설정합니다.(기본 경로는 (사용자)/
 
 ## 선택: exe 로 변환하기
 
-[여기](http://pangsan.tistory.com/125) 를 따라하세요.
+[여기](https://github.com/itstake/MinecraftModAutoInstaller/wiki/JSMooth) 를 따라하세요.
 
 

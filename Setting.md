@@ -107,3 +107,9 @@ zip 파일을 압축풀 경로를 설정합니다.(기본 경로는 (사용자)/
 [여기](https://github.com/itstake/MinecraftModAutoInstaller/wiki/JSMooth) 를 따라하세요.
 
 
+
+## 선택: 아이콘 변경하기
+
+jar 파일을 연 후,
+img 폴더를 찾아 그 안에 logonoback.png 이라는 이름으로 아이콘을 바꿔 주세요.
+크기는 156x156 이상의 정사각형을 추천합니다.

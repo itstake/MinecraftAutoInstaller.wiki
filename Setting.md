@@ -15,9 +15,11 @@ MMAI 를 열 수 있는 압축 프로그램
 
 설치할 모드/맵/리소스팩 혹은 기타 파일
 
-선택:jar 파일을 exe 파일로 바꿔주는 [JSmooth](http://jsmooth.sourceforge.net/)
-
 ## 설정파일 설정하기
+
+다운받은 MMAI.zip 의 압축을 풉니다.
+
+![](http://i.imgur.com/KvIOczX.png)
 
 반디집을 이용해 MMAI 베이스(MinecraftModAutoInstaller.jar) 파일을 엽니다.
 
@@ -102,14 +104,23 @@ zip 파일을 압축풀 경로를 설정합니다.(기본 경로는 (사용자)/
 
 
 
-## 선택: exe 로 변환하기
-
-[여기](https://github.com/itstake/MinecraftModAutoInstaller/wiki/JSMooth) 를 따라하세요.
-
-
-
 ## 선택: 아이콘 변경하기
 
 jar 파일을 연 후,
 img 폴더를 찾아 그 안에 logonoback.png 이라는 이름으로 아이콘을 바꿔 주세요.
-크기는 156x156 이상의 정사각형을 추천합니다.
+크기는 156x156 이상의 정사각형을 추천합니다
+
+
+## 선택: exe 로 변환하기
+
+아까 압축을 풀은 MMAI 폴더에 갑니다.
+
+![](http://i.imgur.com/KvIOczX.png)
+
+자신이 설정한 jar 파일의 이름이 MinecraftModAutoInstaller.jar 인지 확인하고,
+ExePacking.bat 파일을 실행합니다.
+
+
+![](http://i.imgur.com/fU3D89Z.png)
+
+파일 생성이 완료되었습니다.

@@ -21,7 +21,7 @@ unzip.properties 에서 압축 파일 설정 파일을 추가합니다.
 
 `bc.properties=BouncingChicken a8`
 
-`resource.properties=맑은 고딕 리소스팩`
+`resource.properties=맑은 고딕 리소스팩(선택)`
 
 으로 설정했을 때 표시되는 화면입니다.
 

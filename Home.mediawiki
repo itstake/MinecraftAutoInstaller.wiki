@@ -6,12 +6,12 @@
 
 
 
-==MMAI 란?==
+==MAI 란?==
 
-MMAI(MinecraftModAutoInstaller) 는 마인크래프트 모드/맵/리소스팩 등을 쉽게 설치할 수 있도록
+MAI(MinecraftAutoInstaller) 는 마인크래프트 모드/맵/리소스팩 등을 쉽게 설치할 수 있도록
 해 주는 간편설치기 베이스입니다.
 
-MMAI 에 대한 정보는 [http://itstake.tk/mmai 이곳] 을 참조하세요.
+MAI 에 대한 정보는 [http://itstake.tk/mai 이곳] 을 참조하세요.
 
 ==준비중/계획중인 기능==
 

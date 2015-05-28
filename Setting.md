@@ -61,13 +61,6 @@ settings 폴더로 들어갑니다.
 
 ![](http://i.imgur.com/z0PJPuw.png)(installcom=설치가 완료되었습니다!\n마인크래프트를 켜고 플레이하세요! 일때)
 
-
-#### unzippath
-
-zip 파일을 압축풀 경로를 설정합니다.(기본 경로는 (사용자)/AppData/Roaming/.minecraft 입니다.)
-
-자세한 정보는 [압축 파일](https://github.com/itstake/MinecraftModAutoInstaller/wiki/Zip File) 참조
-
 #### description
 
 설치할 것의 설명을 설정합니다.(\n 으로 새줄을 넘깁니다.)
@@ -102,6 +95,13 @@ zip 파일을 압축풀 경로를 설정합니다.(기본 경로는 (사용자)/
 
 자세한 정보는 [업데이트](https://github.com/itstake/MinecraftModAutoInstaller/wiki/Update) 참조
 
+## 설치할 파일 추가하기
+
+
+2.0 이후로 설치 파일의 추가 방법이 변경되었습니다.
+
+[압축 파일](https://github.com/itstake/MinecraftModAutoInstaller/wiki/Zip File) 에서 도움말을 보세요.
+
 
 
 ## 선택: 아이콘 변경하기
@@ -123,4 +123,4 @@ ExePacking.bat 파일을 실행합니다.
 
 ![](http://i.imgur.com/fU3D89Z.png)
 
-파일 생성이 완료되었습니다
+파일 생성이 완료되었습니다!

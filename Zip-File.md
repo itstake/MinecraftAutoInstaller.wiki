@@ -26,7 +26,7 @@
 여러분이 설치할 파일들은 괭장히 다양한 파일들일 것입니다.
 여러분이 압축한 파일을 어떻게 푸는지 알아보고, 이에 대해 압축 파일을 만드는 방법을 알아봅니다.
 
-MMAI 에서 압축 파일은
+MAI 에서 압축 파일은
 
 unzippath 아래에 풀어집니다.
 (만약 unzippath 가 versions 라면 versions 아래에 압축 파일이 풀어진다는 것이지요.)
@@ -135,7 +135,7 @@ zip 파일 안에 그대로 넣어주시면 됩니다.
 
 먼저 압축 파일의 이름을 un 으로 변경해 줍니다.(확장자까지 포함하면 un.zip)
 
-다음은 MinecraftModAutoInstall.jar 를 반디집으로 열어줍니다.
+다음은 MinecraftAutoInstaller.jar 를 반디집으로 열어줍니다.
 
 ![](http://i.imgur.com/TDULOQ7.png)
 
@@ -145,5 +145,4 @@ zip 파일 안에 그대로 넣어주시면 됩니다.
 ![](http://i.imgur.com/iouKxQp.png)
 
 그리고 스샷처럼 un.zip 파일을 안에 넣어준 다음에 닫습니다.
-
 

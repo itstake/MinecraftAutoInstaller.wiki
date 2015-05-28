@@ -1,27 +1,27 @@
 # 설치기 설정하기
 
-MMAI 로 어떻게 쉽게 간편 설치기를 만들까요?
+MAI 로 어떻게 쉽게 간편 설치기를 만들까요?
 
 이 방법만 따라하면 쉽게 할 수 있습니다.
 
 
 ## 준비물
 
-MMAI 를 열 수 있는 압축 프로그램
+MAI 를 열 수 있는 압축 프로그램
 
 [반디집](http://bandisoft.co.kr/bandizip) 을 추천합니다.(알집의 경우는 jar 파일이 인식되지 않는 경우가 있을 수 있습니다.)
 
-[MMAI](http://github.com/itstake/MinecraftModAutoInstaller/releases)
+[MAI](http://github.com/itstake/MinecraftModAutoInstaller/releases)
 
 설치할 모드/맵/리소스팩 혹은 기타 파일
 
 ## 설정파일 설정하기
 
-다운받은 MMAI.zip 의 압축을 풉니다.
+다운받은 MAI.zip 의 압축을 풉니다.
 
 ![](http://i.imgur.com/KvIOczX.png)
 
-반디집을 이용해 MMAI 베이스(MinecraftModAutoInstaller.jar) 파일을 엽니다.
+반디집을 이용해 MAI 베이스(MinecraftModAutoInstaller.jar) 파일을 엽니다.
 
 ![](http://i.imgur.com/bdzBTpd.png)
 
@@ -113,14 +113,14 @@ img 폴더를 찾아 그 안에 logonoback.png 이라는 이름으로 아이콘�
 
 ## 선택: exe 로 변환하기
 
-아까 압축을 풀은 MMAI 폴더에 갑니다.
+아까 압축을 풀은 MAI 폴더에 갑니다.
 
 ![](http://i.imgur.com/KvIOczX.png)
 
-자신이 설정한 jar 파일의 이름이 MinecraftModAutoInstaller.jar 인지 확인하고,
+자신이 설정한 jar 파일의 이름이 MinecraftAutoInstaller.jar 인지 확인하고,
 ExePacking.bat 파일을 실행합니다.
 
 
 ![](http://i.imgur.com/fU3D89Z.png)
 
-파일 생성이 완료되었습니다.
+파일 생성이 완료되었습니다

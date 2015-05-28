@@ -4,21 +4,63 @@
 
 이 페이지에는 설치할 파일을 압축하고, 설치기에 넣어 설치하고 나서 잘 인식되도록 하는 방법을 배웁니다.
 
-## 압축 파일을 풀 경로 설정
+## 압축 파일 설정 파일 추가
 
-설정 파일(setting.properties) 에서,
 
-압축을 풀 파일의 경로를 설정해야 합니다.
+### 압축 파일 설정 파일 등록
 
-**versions 폴더 안에 풀어야 할 경우(포지 모드가 아닌 모드):**versions 입력
+unzip.properties 에서 압축 파일 설정 파일을 추가합니다.
 
-**mods 폴더 안에 풀어야 할 경우(포지 모드):**mods 입력
+![](http://i.imgur.com/gH7igRD.png)
 
-**shaderpack 폴더 안에 풀어야 할 경우(GLSL Shader):**shaderpack 입력
+(형식은 properties 이름=보여질 이름 입니다.)
 
-**resourcepack 폴더 안에 풀어야 할 경우(리소스팩):**resourcepack 입력
+보여질 이름은 모드가 여러개 있을 경우 모드 선택 화면에서 보여지게 됩니다.
 
-**saves 폴더 안에 풀어야 할 경우(맵):**saves 입력
+![](http://i.imgur.com/bWDurBQ.png)
+
+`bc.properties=BouncingChicken a8`
+
+`resource.properties=맑은 고딕 리소스팩`
+
+으로 설정했을 때 표시되는 화면입니다.
+
+### 압축 파일 설정 파일 만들기
+
+기본적으로 들어있는 default.properties 파일을 이용해 설정 파일을 만듭니다.
+설정 파일의 이름은 위에서 등록한 이름이여야 합니다.
+
+![](http://i.imgur.com/D7fSyTZ.png)
+
+#### unzippath
+
+압축 파일의 압축을 풀 경로를 설정합니다.
+
+예) 포지 모드 파일일 경우: mods
+
+리소스팩 파일일 경우: resourcepacks
+
+#### zippath
+
+압축 파일의 경로를 설정합니다.(jar 파일 안의 /zip/ 경로가 기본입니다.)
+
+예) un.zip 일 경우: jar 파일 안의 zip 폴더 안에 un.zip 이라는 이름으로 넣어야 인식
+
+#### checked
+
+기본적으로 체크되어서 설치 될지 여부를 설정합니다.(설치할 모드가 1개일경우 해당되지 않음)
+
+`checked=false` 체크하지 않음
+
+`checked=true` 기본적으로 체크됨
+
+#### change
+
+체크 여부를 사용자가 설정할 수 있는지 설정합니다.(설치할 모드가 1개일경우 해당하지 않음)
+
+`change=false` 사용자가 바꿀 수 없음
+
+`change=true` 사용자가 바꿀 수 있음
 
 
 ## 압축 파일 만들기
@@ -133,7 +175,7 @@ zip 파일 안에 그대로 넣어주시면 됩니다.
 
 ## 압축파일을 설치기 안에 넣기
 
-먼저 압축 파일의 이름을 un 으로 변경해 줍니다.(확장자까지 포함하면 un.zip)
+먼저 압축 파일의 이름을 위에서 설정한 이름 으로 변경해 줍니다.(확장자까지 포함하면 이름.zip)
 
 다음은 MinecraftAutoInstaller.jar 를 반디집으로 열어줍니다.
 
@@ -144,5 +186,5 @@ zip 파일 안에 그대로 넣어주시면 됩니다.
 
 ![](http://i.imgur.com/iouKxQp.png)
 
-그리고 스샷처럼 un.zip 파일을 안에 넣어준 다음에 닫습니다.
+그리고 스샷처럼 이름.zip 파일을 안에 넣어준 다음에 닫습니다.
 

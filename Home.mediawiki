@@ -12,8 +12,3 @@ MAI(MinecraftAutoInstaller) 는 마인크래프트 모드/맵/리소스팩 등�
 해 주는 간편설치기 베이스입니다.
 
 MAI 에 대한 정보는 [http://itstake.tk/mai 이곳] 을 참조하세요.
-
-==준비중/계획중인 기능==
-
-1. 다중 설치 기능
-

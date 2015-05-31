@@ -1,13 +1,13 @@
-# 압축 파일 설정
+# 설치 프로파일
 
 [설정 문서로 돌아가기](http://github.com/itstake/MinecraftModAutoInstaller/wiki/Setting)
 
-이 페이지에는 설치할 파일을 압축하고, 설치기에 넣어 설치하고 나서 잘 인식되도록 하는 방법을 배웁니다.
+이 페이지에는 설치 프로파일을 수정하여 경로를 백업/삭제 하거나 새로운 파일을 설치하는 방법을 배웁니다.
 
-## 압축 파일 설정 파일 추가
+## 설치 프로파일 추가
 
 
-### 압축 파일 설정 파일 등록
+### 설치 프로파일 등록
 
 unzip.properties 에서 압축 파일 설정 파일을 추가합니다.
 
@@ -25,7 +25,7 @@ unzip.properties 에서 압축 파일 설정 파일을 추가합니다.
 
 으로 설정했을 때 표시되는 화면입니다.
 
-### 압축 파일 설정 파일 만들기
+### 설치 프로파일파일 만들기
 
 기본적으로 들어있는 default.properties 파일을 이용해 설정 파일을 만듭니다.
 설정 파일의 이름은 위에서 등록한 이름이여야 합니다.
@@ -61,6 +61,60 @@ unzip.properties 에서 압축 파일 설정 파일을 추가합니다.
 `change=false` 사용자가 바꿀 수 없음
 
 `change=true` 사용자가 바꿀 수 있음
+
+#### deletemode
+
+디렉토리 삭제를 할 것인지 선택합니다.
+
+`deletemode=false` 디렉토리 삭제를 하지 않음
+
+`deletemode=true` 디렉토리 삭제를 함
+
+#### deletepath
+
+디렉토리 삭제를 한다면, 어떤 디렉토리를 삭제할 것인지 선택합니다.
+
+
+예) 포지 모드 파일일 경우: mods
+
+리소스팩 파일일 경우: resourcepacks
+
+
+#### nounzip
+
+모드 설치를 할 것인지 설정합니다.(삭제 혹은 백업만 할 때 필요합니다.)
+
+`nounzip=false` 모드 설치를 함
+
+`nounzip=true` 모드 설치를 하지 않음
+
+
+#### backupmode
+
+백업을 할 것인지 설정합니다.
+
+`backupmode=false` 백업을 하지 않습니다.
+
+`backupmode=true` 백업을 합니다.
+
+
+#### backupfrompath
+
+어떤 폴더/파일을 백업할 것인지 설정합니다.
+
+예) 포지 모드 폴더일 경우: mods
+
+리소스팩 폴더일 경우: resourcepacks
+
+
+#### backuptopath
+
+백업 할 파일을 어느 폴더로 옮길지 설정합니다.
+비워둘 경우엔 .minecraftbackup 폴더 안에 백업됩니다.
+
+예) 포지 모드 백업일 경우: modsbackup
+
+리소스팩 폴더 백업일 경우: resourcepackbackup
 
 
 ## 압축 파일 만들기
